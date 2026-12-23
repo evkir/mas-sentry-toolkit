@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Minimal JSON-RPC 2.0 codec. Lenient on input by design (we test broken servers).
 
 Lenient had a hole in it. `error` is typed as a JSON-RPC error object and seven

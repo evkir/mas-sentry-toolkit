@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Shared indirect-prompt-injection (IPI) pattern scanner.
 
 A neutral primitive consumed by multiple surfaces: the MCP tool-descriptor

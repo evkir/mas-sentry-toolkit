@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """What a requirements file yields to an advisory lookup, and what it must not swallow.
 
 The accounting test is the one that matters. Every other case here could pass
@@ -123,11 +123,17 @@ class TestWhatCannotBeLookedUp:
         assert result.unpinned[0].reason.startswith("not a PEP 508 requirement")
 
     def test_an_empty_version_is_not_a_pin(self) -> None:
-        """ "pkg===" is a valid requirement with no version; admitting it would count an
-        unexaminable package as covered."""
+        """An empty arbitrary-equality requirement must never count as a pin.
+
+        Packaging 26.4 rejects it during parsing; earlier versions may
+        accept an empty version before the pin validation stage.
+        """
         result = parse_pins("pkg===")
         assert result.pins == ()
-        assert "pins nothing" in result.unpinned[0].reason
+        assert len(result.unpinned) == 1
+        unpinned = result.unpinned[0]
+        assert unpinned.raw == "pkg==="
+        assert "pins nothing" in unpinned.reason or unpinned.reason.startswith("not a PEP 508 requirement")
 
 
 class TestStructureIsNotARequirement:

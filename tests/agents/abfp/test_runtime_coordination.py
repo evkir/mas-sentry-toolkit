@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """End-to-end: a passive scan reports unexplained temporal coupling.
 
 Message timestamps are driven deterministically by patching the observer clock,

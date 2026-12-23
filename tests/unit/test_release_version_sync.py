@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Guard: the version that ships has a changelog section of its own.
 
 Releases are cut by pushing a `v*` tag, which builds and publishes whatever

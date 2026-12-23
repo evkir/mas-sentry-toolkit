@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """HTTP+SSE and streamable-HTTP transports.
 
 Streamable HTTP carries two pieces of per-connection state that live at the

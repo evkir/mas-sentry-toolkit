@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """DNS rebinding tester. Reports whether a localhost MCP HTTP endpoint accepts
 requests with a `Host:` header pointing to an attacker-controlled domain.
 

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Decide whether an advisory applies to the release a lockfile pins.
 
 Split from model.py on the line O-2 drew between known_cves.py and cve_match.py:

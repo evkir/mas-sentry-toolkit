@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Wire the static agentic modules into the UnifiedThreatEngine.
 
 Only static-input modules are wired here. The live probes (goal hijack,

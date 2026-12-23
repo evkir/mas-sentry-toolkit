@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """
 ABFP — Agent Behavioral Fingerprinting Protocol
 Core data models: MessageEvent, AgentFingerprint, BehavioralBaseline

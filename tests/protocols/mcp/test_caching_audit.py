@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The SEP-2549 declaration is read for what it says, not repaired.
 
 Every case here is built from values a target sent, because that is where the

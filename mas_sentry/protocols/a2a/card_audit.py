@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Audit a discovered A2A AgentCard for security-relevant configuration.
 
 Only properties an AgentCard can actually express are checked here. Two

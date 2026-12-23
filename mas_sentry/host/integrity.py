@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Report a config the operator is not the only one able to change.
 
 The file decides what the host executes, so whoever can rewrite it has code

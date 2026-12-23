@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Passive exfiltration-channel detection over live agent traffic.
 
 Sibling to payload_injection: that module flags injection directives arriving

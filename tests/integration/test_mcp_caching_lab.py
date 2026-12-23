@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """SEP-2549 and the instructions string, against the reference SDK on a real wire.
 
 The unit suites for both audits feed the client hand-written results, which

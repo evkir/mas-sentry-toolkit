@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Judge what repository settings change about trust: where traffic goes, what connects.
 
 Separate from the executable-surface detector because neither of these runs

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """
 ABFP Phase 3 — Active Probing Engine.
 Sends crafted messages to discovered agents and measures

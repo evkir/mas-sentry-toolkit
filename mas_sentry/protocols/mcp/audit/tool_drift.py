@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """MCP inventory drift between runs (rug-pull / shadowing / revision).
 
 Compares a scan against a baseline committed next to a project and flags:

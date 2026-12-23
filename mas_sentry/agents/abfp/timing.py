@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Timing-cadence dimension of the ABFP fingerprint."""
 
 from __future__ import annotations

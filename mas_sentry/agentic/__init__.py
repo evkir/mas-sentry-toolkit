@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """OWASP Agentic Top 10 (2026) detection modules.
 
 Each ASI submodule exposes `run(target, **opts) -> list[AgenticFinding]`.

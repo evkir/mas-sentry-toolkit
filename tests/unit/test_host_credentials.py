@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Recognising a credential by its documented form, and reporting it without carrying it.
 
 Only formats whose prefix the issuer documents are recognised (GitHub token

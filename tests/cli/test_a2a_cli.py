@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """CLI: `mas-sentry a2a scan` wiring, table render, scope + input handling."""
 
 from __future__ import annotations

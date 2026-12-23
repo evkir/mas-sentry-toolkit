@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Resource Exhaustion (MST-only category).
 
 Probe payloads designed to test budget/limit enforcement. We never run them

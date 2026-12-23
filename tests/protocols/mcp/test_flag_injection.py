@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Flag injection, confirmed by what the binary echoed rather than by a canary.
 
 Source: CVE-2025-68144 (`mcp-server-git` < 2025.12.17, GHSA-9xwc-hfwc-8w59).

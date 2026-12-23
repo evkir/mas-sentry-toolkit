@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """ASI02 — Tool Misuse & Exploitation.
 
 We detect three sub-classes from a tool inventory:

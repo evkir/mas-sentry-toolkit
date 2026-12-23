@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """One HTTP request must not be able to hold the scan open.
 
 Driven against a real socket rather than a mock. The defect these cases pin is

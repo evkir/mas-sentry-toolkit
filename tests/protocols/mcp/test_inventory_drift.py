@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Drift across the whole inventory, not only the tool list.
 
 Source: the baseline format in `audit/descriptor.py`, measured against NS-8.

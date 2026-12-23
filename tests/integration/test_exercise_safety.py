@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A default scan must not run an operation on the target.
 
 Separate from the desync lab that shares the rig with it, because the claim is

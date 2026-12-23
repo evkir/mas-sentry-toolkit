@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """ASI10 — Rogue Agent.
 
 Thin adapter that re-emits ABFP rogue findings (mas_sentry.agents.abfp.rogue)

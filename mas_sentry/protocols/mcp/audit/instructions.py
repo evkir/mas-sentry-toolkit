@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Audit of the server's `instructions` string.
 
 The field is the one piece of server-authored prose a host puts into model

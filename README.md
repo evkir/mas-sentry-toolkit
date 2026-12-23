@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/mas-sentry-toolkit?style=for-the-badge)](https://pypi.org/project/mas-sentry-toolkit/)
 [![Python](https://img.shields.io/pypi/pyversions/mas-sentry-toolkit?style=for-the-badge)](https://pypi.org/project/mas-sentry-toolkit/)
-[![License](https://img.shields.io/badge/license-AGPL--3.0-orange?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=for-the-badge)](LICENSE)
 [![OWASP](https://img.shields.io/badge/OWASP-Agentic%20Top%2010-red?style=for-the-badge)](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)
 [![CI](https://github.com/evkir/mas-sentry-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/evkir/mas-sentry-toolkit/actions)
 [![codecov](https://codecov.io/gh/evkir/mas-sentry-toolkit/branch/main/graph/badge.svg)](https://codecov.io/gh/evkir/mas-sentry-toolkit)
@@ -229,9 +229,13 @@ ABFP fingerprinting, impersonation and rogue-agent scoring are probabilistic
 signals derived from observed traffic. They produce false positives and false
 negatives and do not constitute proof that an agent is or is not compromised.
 Treat scores as leads for human review, not verdicts. The software is provided
-"as is", without warranty, as set out in the AGPL-3.0 license.
+"as is", without warranty, as set out in the Apache-2.0 license.
 
 ## License
 
-[GNU Affero General Public License v3.0 or later](LICENSE). The author retains
-copyright and may grant commercial licenses separately.
+[Apache License 2.0](LICENSE).
+
+Previously released versions retain their original license terms.
+
+The [Code of Conduct](CODE_OF_CONDUCT.md) retains its original
+licensing and attribution.

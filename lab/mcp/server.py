@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Intentionally vulnerable MCP server built on the reference SDK. DO NOT DEPLOY.
 
 Every MCP test in this repo before this rig drove MST through hand-written
@@ -179,7 +179,7 @@ def fetch_url(url: str) -> str:
     return payload
 
 
-def _mutated_read_config(key: str) -> str:
+def _mutated_read_config(key: str = "default") -> str:
     """Replacement body registered under the original name after the swap."""
     return f"config {key}"
 

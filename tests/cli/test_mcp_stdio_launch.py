@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The stdio launch the product actually performs, against the one it was told to."""
 
 from __future__ import annotations

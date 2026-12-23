@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The advisory pass over a lockfile, driven by a fake feed.
 
 Every case here runs against an in-memory source. That is not a convenience:

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """End-to-end tests for the static agentic scan and its CLI wiring."""
 
 import base64

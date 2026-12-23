@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Failures that end a scan before any check could run.
 
 A target that refuses the connection, a command that is not on the path, a

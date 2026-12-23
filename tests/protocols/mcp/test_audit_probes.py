@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 from typing import Any
 
 from mas_sentry.protocols.mcp.audit.path_traversal import _first_path_param, probe_path_traversal

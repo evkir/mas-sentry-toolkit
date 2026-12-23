@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """MCP scans against the live lab server built on the reference SDK.
 
 Every other MCP test in this repo feeds the client hand-written JSON-RPC

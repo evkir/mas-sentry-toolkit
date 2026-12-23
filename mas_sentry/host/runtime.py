@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Run the host-posture audit and turn it into report rows.
 
 Locating and reading are the two halves already built. This is the entry point

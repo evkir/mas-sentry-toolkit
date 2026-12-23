@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The known-vulnerable server table, loaded from data rather than held in code.
 
 The table used to be a dict literal inside fingerprint(), keyed on distribution

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The `--fail-on` option shared by every scanning command.
 
 The decision lives in `core.gating`, which knows nothing about the CLI. This is

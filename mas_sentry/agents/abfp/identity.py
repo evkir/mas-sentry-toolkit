@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Heuristic agent identity inference for MAS where client_id is anonymous/random."""
 
 from __future__ import annotations

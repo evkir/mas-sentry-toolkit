@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Unified Threat Engine — entry point for cross-module scans.
 
 Independent of the legacy SentryEngine (core/engine.py). Modules are simple

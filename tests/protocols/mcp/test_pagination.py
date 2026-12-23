@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Paginated listings: the whole inventory, and a bound on hostile servers.
 
 Reading only the first page is the quiet form of the empty-inventory defect.

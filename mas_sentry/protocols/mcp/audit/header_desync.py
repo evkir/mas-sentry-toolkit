@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Detect a server that does not enforce agreement between routing headers and body.
 
 The 2026-07-28 revision made `Mcp-Method` mandatory on every Streamable HTTP

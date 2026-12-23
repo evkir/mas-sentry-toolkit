@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Grading the executable surface of a settings file.
 
 The severity of a repository hook turns on when it runs (a SessionStart/Setup/

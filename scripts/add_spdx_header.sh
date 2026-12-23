@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-SPDX_LINE="# SPDX-License-Identifier: AGPL-3.0-or-later"
+SPDX_LINE="# SPDX-License-Identifier: Apache-2.0"
 added=0; skipped=0
 while IFS= read -r -d '' file; do
     if grep -q "SPDX-License-Identifier" "$file"; then

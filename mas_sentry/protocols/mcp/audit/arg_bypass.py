@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Probe whether a tool argument reaches a shell from behind a command allowlist.
 
 Source: CVE-2026-85660 (`cli-mcp-server` <= 0.2.5, CVSS v4 9.2, CWE-78).

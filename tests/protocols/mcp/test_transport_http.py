@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Streamable-HTTP transport state: session id and negotiated protocol revision.
 
 The live rig in tests/integration/test_mcp_lab.py proves the behaviour end to

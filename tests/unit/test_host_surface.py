@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Reading the executable surface of a Claude Code settings file.
 
 Fixture shapes follow the hooks and settings references

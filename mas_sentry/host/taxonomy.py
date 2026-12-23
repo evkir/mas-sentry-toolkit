@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The lenses an operator triages host-posture findings by.
 
 A row reaches every report format on its own, because the conversion path is

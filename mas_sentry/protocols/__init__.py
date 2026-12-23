@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 from .base import BaseProtocolAnalyzer, CapturedMessage
 
 SUPPORTED_PROTOCOLS: dict[str, type[BaseProtocolAnalyzer] | None] = {

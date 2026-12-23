@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Locate the agent-host configurations that launch MCP servers.
 
 The 2026 CVE corpus moved a large part of the MCP attack surface off the

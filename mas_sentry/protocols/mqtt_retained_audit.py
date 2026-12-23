@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Audit the content of retained MQTT messages, not merely their topic names.
 
 The topic walk reported which topics exist. What sits inside a retained message

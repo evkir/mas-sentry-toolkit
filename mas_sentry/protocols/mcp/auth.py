@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """What a refusal tells a client about how to authenticate.
 
 An MCP server that requires OAuth answers an unauthenticated call with 401 and

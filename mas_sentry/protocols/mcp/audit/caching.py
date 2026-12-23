@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Conformance audit of the SEP-2549 freshness declaration.
 
 Every value read here arrived inside an answer the enumeration already asked

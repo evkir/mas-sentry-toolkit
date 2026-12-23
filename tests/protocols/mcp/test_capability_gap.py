@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """-32021: the server refused rather than elicited, and the probe never ran."""
 
 from typing import Any

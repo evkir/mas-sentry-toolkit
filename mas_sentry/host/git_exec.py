@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Judge the keys a repository's git configuration uses to run a program.
 
 The reader (`git_surface.py`) says what the files declare. This says which of

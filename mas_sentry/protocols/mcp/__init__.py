@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Model Context Protocol — independent implementation for offensive testing.
 
 Critical: this is intentionally NOT built on the official `mcp` SDK. A pentest

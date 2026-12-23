@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Read what a repository's own git configuration makes git execute.
 
 Git calls `system`, `global` and `command` scopes "protected configuration" and

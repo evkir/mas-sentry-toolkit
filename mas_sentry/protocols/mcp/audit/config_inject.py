@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Active probe: drop a benign canary command into a vulnerable STDIO config.
 
 We never run destructive commands. The probe appends `; touch <uuid-canary>` to

@@ -8,7 +8,7 @@ version = "0.10.0"
 description = "Offensive-security scanner for multi-agent systems: MCP and A2A agent protocols plus MQTT agent messaging, verified against the reference SDKs. Aligned with OWASP Agentic Top 10 (2026)."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "AGPL-3.0-or-later"
+license = "Apache-2.0"
 license-files = ["LICENSE"]
 authors = [{ name = "Evgeny Kiryak", email = "evgeny@maseclab.com" }]
 keywords = ["security", "pentesting", "multi-agent-systems", "mqtt", "amqp", "mcp", "a2a", "owasp", "agentic-ai", "llm-security", "abfp"]

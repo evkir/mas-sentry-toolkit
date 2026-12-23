@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The authorization probe's outcomes other than a reachable tool.
 
 The lab rig covers the two that need a real server: a filter on discovery only,

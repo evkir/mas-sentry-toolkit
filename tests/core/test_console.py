@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The shared console must print target-derived evidence byte-for-byte.
 
 Regression guard: a finding proving LFI/SSRF quotes a line of /etc/passwd, and

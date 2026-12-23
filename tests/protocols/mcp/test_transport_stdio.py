@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """STDIO reads are bounded, and a dead server says why.
 
 A blocking read against a server the target controls is a denial of service on

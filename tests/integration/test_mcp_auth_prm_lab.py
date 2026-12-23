@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The RFC 9728 chain, against the SDK's own route builders.
 
 The unit suite drives the audit from a dictionary, which agrees with whatever

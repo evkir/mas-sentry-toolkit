@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Agent-host posture: the configuration on the operator's own machine.
 
 A scanned MCP server is one half of the surface. The other half is the host

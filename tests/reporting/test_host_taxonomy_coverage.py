@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Host-posture findings carry the lenses an operator triages by.
 
 `test_check_key_coverage` guards this for the MCP surface and says why: the

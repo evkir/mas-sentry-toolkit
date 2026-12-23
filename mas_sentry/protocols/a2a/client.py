@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A2A client speaking the JSON-RPC 2.0 binding.
 
 This is the most common real-world deployment per A2A tooling vendor

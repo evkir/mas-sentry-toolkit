@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """SEP-2663: a task handle is not a result, and must not read as a clean one."""
 
 from typing import Any

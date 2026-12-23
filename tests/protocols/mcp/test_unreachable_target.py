@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A target that cannot be reached still produces a report.
 
 Every other outcome of `mcp scan` reaches a file. An unreachable one used to

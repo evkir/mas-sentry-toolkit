@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Passive indirect-prompt-injection detection over live agent traffic.
 
 The MQTT loop hands every observed payload here. When an agent publishes

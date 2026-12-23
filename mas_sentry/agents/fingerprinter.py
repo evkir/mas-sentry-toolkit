@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """
 ABFPFingerprinter — Phase 1 & 2 implementation.
 Passive collection + fingerprint construction.

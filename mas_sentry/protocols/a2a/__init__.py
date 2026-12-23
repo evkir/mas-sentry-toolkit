@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Google Agent-to-Agent (A2A) protocol — minimal pentest client."""
 
 from .client import A2AClient, A2ARpcError, A2AUnsupportedBindingError, AgentCard, TaskResult, TaskState

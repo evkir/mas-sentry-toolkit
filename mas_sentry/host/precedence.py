@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Flag a repository server that takes over a name the operator configured.
 
 Every other host finding is a property of one file. This one is a property of a

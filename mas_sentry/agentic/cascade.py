@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """ASI08 — Cascading Failure detection.
 
 Given a multi-agent call graph, detect:

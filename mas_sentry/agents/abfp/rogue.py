@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Rogue-agent detector. Maps to OWASP ASI10."""
 
 from __future__ import annotations

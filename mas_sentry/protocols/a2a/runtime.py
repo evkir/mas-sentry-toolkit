@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A2A scan orchestrator.
 
 Discover the AgentCard, audit it (passive), and - when explicitly enabled -

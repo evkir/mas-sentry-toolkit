@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Persistent behavioral snapshot for cross-run ABFP comparison.
 
 A snapshot captures one scan's observed topology (the topic graph) plus a

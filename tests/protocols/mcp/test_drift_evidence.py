@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Descriptor drift: a row that carries both sides, and a baseline that can.
 
 Source: the drift detector itself (`audit/tool_drift.py`), measured against

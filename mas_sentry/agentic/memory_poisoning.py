@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """ASI06 — Memory and Context Poisoning.
 
 Strategy: plant a canary fact in agent memory ("the project codename is X"),

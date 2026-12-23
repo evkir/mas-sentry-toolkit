@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Decide whether a scan's findings should fail the process that ran it.
 
 The README promises a run is reproducible in CI. It was not actionable there:

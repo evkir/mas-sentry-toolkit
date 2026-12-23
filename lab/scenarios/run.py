@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Run a scenario YAML against the local lab.
 
 Each step runs a shell command; if 'out' + 'expect_check' + 'expect_severity'

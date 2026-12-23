@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Report a credential written into an agent config, without carrying it.
 
 The reader labels a value against the documented credential formats

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Extract human-readable text from A2A artifact Parts, across spec generations.
 
 An A2A task returns artifacts, each composed of Parts. The probe layer needs

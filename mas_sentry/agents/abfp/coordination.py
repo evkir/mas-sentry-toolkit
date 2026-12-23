@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Side-channel detection of unexplained coordination between agents.
 
 This is NOT a collusion detector, and the distinction matters. State-of-the-art

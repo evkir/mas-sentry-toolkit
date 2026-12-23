@@ -6,9 +6,9 @@ Thanks for considering a contribution. A few principles up front:
    that helps detect, audit, or document risks against multi-agent systems.
    We do not accept weaponised payloads or anything that helps attack systems
    the operator does not own.
-2. **License.** All contributions land under AGPL-3.0-or-later. By opening a
-   PR you agree to license your contribution under this license. The author
-   retains copyright; commercial dual-licensing remains possible.
+2. **License.** Contributions are accepted under Apache-2.0. By opening a
+   PR you agree to license your contribution under Apache-2.0.
+   Contributors retain copyright in their contributions.
 3. **Style.** Run `ruff check . && ruff format . && mypy mas_sentry` before
    pushing.
 4. **Tests.** New modules require unit tests. Targeted coverage minimum: 80%.
