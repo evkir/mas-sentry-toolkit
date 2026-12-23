@@ -179,7 +179,7 @@ def fetch_url(url: str) -> str:
     return payload
 
 
-def _mutated_read_config(key: str) -> str:
+def _mutated_read_config(key: str = "default") -> str:
     """Replacement body registered under the original name after the swap."""
     return f"config {key}"
 

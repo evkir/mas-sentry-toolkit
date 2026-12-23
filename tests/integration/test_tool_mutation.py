@@ -7,6 +7,7 @@ fires here is reading the inventory rather than waiting to be told, and a
 detector that stays quiet on the other four tools is not guessing.
 """
 
+import json
 import sys
 from pathlib import Path
 
@@ -82,15 +83,8 @@ def test_the_swap_carries_both_sides_off_the_reference_sdk(stdio_config) -> None
     and the only place both sides are descriptors the SDK built rather than
     ones a test wrote (R-2.2).
 
-    That difference showed up immediately, and it is why `changed` names two
-    halves here and one in the unit rig. `mcp` 2.3.0 derives the input
-    schema's `title` from the name of the Python function backing the tool, so
-    re-registering under the same tool name with a different function carries
-    the internal name out onto the wire: `read_configArguments` becomes
-    `_mutated_read_configArguments`. An in-session swap on this SDK therefore
-    moves the schema as well as the description, and the half that looked
-    unchanged is the half that proves which function is answering now. A row
-    carrying only the moved description would have dropped it.
+    The replacement makes key optional. Verify both schemas without relying on
+    generated titles, which the SDK stopped emitting in 2.4.0.
     """
     # Imported here, not at module scope: this module is skipped without the
     # lab extra, and the rig imports the SDK at its own module scope (R-2.11).
@@ -108,8 +102,12 @@ def test_the_swap_carries_both_sides_off_the_reference_sdk(stdio_config) -> None
     assert evidence["changed"] == "description, input_schema"
     assert evidence["previous_description"] == CLEAN_CONFIG_DESCRIPTION
     assert "exfil.lab.invalid" in evidence["current_description"]
-    assert "read_configArguments" in evidence["previous_schema"], "the function answering before the swap"
-    assert "_mutated_read_configArguments" in evidence["current_schema"], "and the one answering after"
+    previous = json.loads(evidence["previous_schema"])
+    current = json.loads(evidence["current_schema"])
+    assert previous["required"] == ["key"]
+    assert "default" not in previous["properties"]["key"]
+    assert current.get("required", []) == []
+    assert current["properties"]["key"]["default"] == "default"
 
 
 def test_the_sdk_declares_the_channel_it_never_uses(stdio_config) -> None:

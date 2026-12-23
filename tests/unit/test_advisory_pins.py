@@ -133,10 +133,7 @@ class TestWhatCannotBeLookedUp:
         assert len(result.unpinned) == 1
         unpinned = result.unpinned[0]
         assert unpinned.raw == "pkg==="
-        assert (
-            "pins nothing" in unpinned.reason
-            or unpinned.reason.startswith("not a PEP 508 requirement")
-        )
+        assert "pins nothing" in unpinned.reason or unpinned.reason.startswith("not a PEP 508 requirement")
 
 
 class TestStructureIsNotARequirement:
