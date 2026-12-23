@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A tool filter applied to discovery and not to execution. DO NOT DEPLOY.
 
 Source: CVE-2026-46519 (`mcp-server-kubernetes` 0.2.4-3.5.1, fixed in 3.6.0,

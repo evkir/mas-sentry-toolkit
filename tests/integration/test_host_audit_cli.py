@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The host audit driven through the CLI, and its output through `report convert`.
 
 Every case here goes through `runner.invoke` rather than calling the runtime,

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Audit of the consent surface: what the server asks a human to do.
 
 An elicitation is the one point in MCP where a server reaches past the agent

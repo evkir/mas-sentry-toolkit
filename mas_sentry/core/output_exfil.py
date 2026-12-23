@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Shared agent-output exfiltration-channel scanner.
 
 A neutral primitive, sibling to injection_scan: where that flags hidden

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The executable surface of a repository's own git configuration.
 
 Source: GHSA-9ccr-r5hg-74gf (CVE-2026-45033, GitHub Copilot CLI), the Codex

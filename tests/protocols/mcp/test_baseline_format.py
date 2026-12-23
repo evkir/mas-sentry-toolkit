@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The baseline file format: one envelope, two flat shapes it replaced.
 
 Source: `audit/descriptor.py`, and NS-8. The envelope exists so a baseline can

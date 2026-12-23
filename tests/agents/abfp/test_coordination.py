@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Tests for side-channel coordination detection.
 
 Series are synthetic timestamp streams. The confounder cases matter as much as

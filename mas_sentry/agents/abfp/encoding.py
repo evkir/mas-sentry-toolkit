@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Heuristic payload encoding detector. Returns a label, not a guarantee."""
 
 from __future__ import annotations

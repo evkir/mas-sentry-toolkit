@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 from mas_sentry.agents.abfp import MessageEvent, MessageObserver
 from mas_sentry.agents.abfp.baseline import BaselineCollector
 from mas_sentry.agents.abfp.identity import infer_agent_id

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The basis of a correlation verdict reaches every report format, not two.
 
 A verdict a reviewer cannot reconstruct is not deterministic (R-7.2), and until

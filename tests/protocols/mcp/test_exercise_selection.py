@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Which tools a scan may call on a target it knows nothing about.
 
 `exercise_tools` calls tools on purpose: a server that rewrites a descriptor on

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """End-to-end: a live passive scan surfaces exfiltration beacons on the bus.
 
 The MQTT loop is driven through a faked paho client so no broker is required.

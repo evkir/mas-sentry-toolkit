@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Host-config discovery against real directory trees.
 
 Every case below builds actual files and actual symlinks under tmp_path rather

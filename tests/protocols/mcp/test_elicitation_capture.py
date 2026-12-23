@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """What the server asked a human to do has to survive the parse, on both routes."""
 
 from typing import Any

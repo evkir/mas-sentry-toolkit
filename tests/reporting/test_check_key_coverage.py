@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Every check key the MCP scan can emit is accounted for, and reaches SARIF.
 
 The conversion path is generic - `from_mcp_check` maps any `{check, severity,

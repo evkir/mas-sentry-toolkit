@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Read what an agent settings file makes the host execute.
 
 A Claude Code settings file runs code in two ways. `hooks` binds commands, HTTP

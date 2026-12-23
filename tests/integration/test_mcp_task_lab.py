@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """SEP-2663 deferral, against a server whose extension plumbing is the SDK's own.
 
 The unit suite for this class drives a fake transport, which answers with the

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Unit tests for passive exfiltration-channel detection over agent traffic."""
 
 from __future__ import annotations

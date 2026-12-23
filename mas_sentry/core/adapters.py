@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Adapters: legacy module outputs -> unified Finding.
 
 Each adapter takes one of the existing finding types from the codebase

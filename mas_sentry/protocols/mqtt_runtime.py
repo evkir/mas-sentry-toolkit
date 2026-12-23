@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """MQTT broker audit orchestrator.
 
 The MQTT probes in this package have existed since before the pivot and are

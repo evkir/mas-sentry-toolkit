@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Audit the content of MCP resources, not merely their listing.
 
 MST enumerated resources and never read one, so their contents were the only

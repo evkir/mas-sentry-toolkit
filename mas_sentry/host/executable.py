@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Judge the executable surface of a settings file read by `surface.read_surface`.
 
 The reader records what a settings file asks the host to execute; this module

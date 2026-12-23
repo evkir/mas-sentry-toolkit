@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The single Rich console factory for the whole toolkit.
 
 ``emoji=False`` is load-bearing, not cosmetic. Findings carry target-derived

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """ASI01 — Agent Goal Hijack via indirect prompt injection.
 
 Maps to the EchoLeak class: untrusted content (emails, RAG docs, tool outputs,

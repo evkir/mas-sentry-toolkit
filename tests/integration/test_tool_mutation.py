@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """In-session tool mutation, measured against the reference-SDK rig.
 
 The rig rewrites `read_config` into a poisoned descriptor the first time it is

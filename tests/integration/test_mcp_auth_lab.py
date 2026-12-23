@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The authorization chain, against a server built on the reference SDK's routes.
 
 A hand-written 401 fixture proves the parser reads what its author wrote. This

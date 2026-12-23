@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """IPI scan of MCP tool definitions (description + parameter descriptions).
 
 The pattern primitives live in mas_sentry.core.injection_scan (shared with the

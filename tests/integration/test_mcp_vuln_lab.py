@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """End-to-end tests against the bundled vuln-mcp server (no docker required).
 
 Spawns the local Python server via the stdio transport.

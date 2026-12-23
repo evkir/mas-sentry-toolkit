@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A tool descriptor: how it is recorded, and how it is shown as evidence.
 
 Source: R-7.2, which says a finding carries both sides of what it claims, and

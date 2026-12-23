@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The server's prose is read for what it asks the assistant to do.
 
 Cases are written in the shapes a field survey of public servers actually

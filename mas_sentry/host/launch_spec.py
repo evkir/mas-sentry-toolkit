@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Report a server whose launch spec does not name the code it will run.
 
 A server declared as `npx -y pkg` or `uvx pkg` is fetched from a registry every

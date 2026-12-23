@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A refused listing must not read as an empty one.
 
 `list_tools`, `list_prompts` and `list_resources` all return `[]` on failure,

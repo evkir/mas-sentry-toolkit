@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Shared MQTT connection handling: distinct failure modes and CONNACK waiting.
 
 Three probes in this package each open their own MQTT connection, and each

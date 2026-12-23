@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Read the exact releases a requirements file pins, and say what it could not read.
 
 An advisory lookup needs a distribution name and one released version. A

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Cascade blast-radius over the live agent-topic interaction graph.
 
 Given a rogue or impersonating agent, estimate how far a contamination it

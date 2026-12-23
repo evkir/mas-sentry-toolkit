@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Where advisories come from, as a port the scan depends on rather than a client.
 
 The scan must not reach the network. R-7.3 says nothing about the target leaves

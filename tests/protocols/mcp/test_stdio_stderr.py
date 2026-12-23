@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A server that logs must not be a server that hangs the scan."""
 
 from __future__ import annotations

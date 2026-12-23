@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Argument-bypass probing: three outcomes, and a verdict rebuilt from the wire.
 
 Source: CVE-2026-85660 (`cli-mcp-server` <= 0.2.5, CVSS v4 9.2, CWE-78).

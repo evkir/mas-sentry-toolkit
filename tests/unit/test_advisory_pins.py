@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """What a requirements file yields to an advisory lookup, and what it must not swallow.
 
 The accounting test is the one that matters. Every other case here could pass

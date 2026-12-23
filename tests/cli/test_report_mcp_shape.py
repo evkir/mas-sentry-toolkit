@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """`report convert` has to recognise the shape the MCP scan actually writes.
 
 `mas-sentry mcp scan --out` produces {check, severity, detail} rows, not unified

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Single Finding model used by every module. Replaces ad-hoc dicts.
 
 Note: legacy FindingDict (mas_sentry.core.types) and the protocol-specific

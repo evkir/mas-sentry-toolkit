@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """An authorization boundary that admits a caller it should have refused.
 
 Source: CVE-2026-59822 (`litellm` < 1.84.0, GHSA-7488-6r32-c95q), the first MCP

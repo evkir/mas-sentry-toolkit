@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Decide whether a listed CVE applies to the release a target announced.
 
 Separate from known_cves.py on the same line O-2 drew between surface.py and

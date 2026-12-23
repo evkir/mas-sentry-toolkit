@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Probe behaviour against structured tool results and tool-level errors.
 
 These probes call tools/call directly through the codec, so a stub transport is

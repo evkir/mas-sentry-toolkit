@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Load and evaluate poisoning patterns from local MCPTox-style fixtures.
 
 We ship a tiny built-in corpus (16 patterns) and let users extend via JSON.

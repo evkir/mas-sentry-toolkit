@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Impersonation detector: same agent_id, materially different fingerprint.
 
 Compares a learned baseline digest against the current run's digest for one

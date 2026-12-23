@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """What the reference SDK puts in serverInfo.version when the server names none.
 
 O-3 correlates CVEs by version range, which presumes the version observed on the

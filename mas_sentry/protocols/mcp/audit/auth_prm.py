@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """RFC 9728: what a server publishes about how to authenticate to it.
 
 A server that refuses an unauthenticated call points, in `WWW-Authenticate`,

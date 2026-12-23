@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """What a verdict means, exercised with no feed present.
 
 The cases that matter most here are the ones returning None. A three-outcome

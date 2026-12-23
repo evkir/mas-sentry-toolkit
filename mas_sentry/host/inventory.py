@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Read a located agent-host config into one normalised server inventory.
 
 Four dialects describe the same thing differently. VS Code keys the server map

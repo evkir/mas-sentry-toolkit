@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Version-range correlation, against a table written for the purpose.
 
 The shipped table cannot exercise this. A survey of nine published servers on

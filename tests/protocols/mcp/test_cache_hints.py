@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """SEP-2549 freshness fields, captured from answers the scan already asked for.
 
 The values ride inside listing results, so recording them costs nothing on the

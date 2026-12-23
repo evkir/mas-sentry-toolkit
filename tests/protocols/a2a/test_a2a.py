@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A2A unit tests. No real network — all HTTP traffic uses httpx.MockTransport."""
 
 import base64

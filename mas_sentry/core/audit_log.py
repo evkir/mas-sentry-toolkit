@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Append-only JSONL audit log. One line per privileged action."""
 
 from __future__ import annotations

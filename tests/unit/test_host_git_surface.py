@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The git-configuration reader: what it parses, what it walks, what it refuses.
 
 Every structural fact asserted here was measured against git 2.43.0 before the

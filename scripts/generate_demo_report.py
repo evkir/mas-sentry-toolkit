@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """
 Demo script: generate a sample MAS-Sentry HTML + JSON report.
 Usage: python3 scripts/generate_demo_report.py

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Read MCP CallToolResult payloads: content blocks and tool-level errors.
 
 Two protocol facts drive this module, and missing either one costs detections.

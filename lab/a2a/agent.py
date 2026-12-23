@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Intentionally vulnerable A2A agent for the lab. DO NOT DEPLOY.
 
 Built on the reference `a2a-sdk` rather than hand-rolled JSON so the rig

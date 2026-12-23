@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 ### Changed
+- Relicensed the project code from AGPL-3.0-or-later to Apache-2.0.
+  Previously released versions retain their original license terms.
 - **Breaking** The tool-descriptor baseline is written as an envelope with a
   `baseline_version` and a `tools` section, where it used to be a flat map keyed
   by tool name. A baseline records what one scan saw, and the surfaces behind

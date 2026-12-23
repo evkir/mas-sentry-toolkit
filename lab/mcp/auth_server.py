@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """An MCP resource server that answers 401 with a real RFC 9728 discovery chain.
 
 Built on the reference SDK's own route builders rather than on hand-written

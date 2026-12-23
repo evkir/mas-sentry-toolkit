@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Audit what an MCP Apps UI declares about itself.
 
 MCP Apps (SEP-1865) lets a server ship an HTML document under a `ui://` URI

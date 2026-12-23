@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Passive A2A scan against the live lab agent built on the reference SDK.
 
 Every other A2A test in this repo drives the client through

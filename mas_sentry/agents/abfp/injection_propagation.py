@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Transitive indirect-prompt-injection propagation across the agent bus.
 
 The single-agent ``injection`` dimension flags an agent that *emits* injection

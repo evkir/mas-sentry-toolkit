@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Advisory lookup for pinned dependencies, kept off the scan's network path.
 
 The package carries the vocabulary (model), the port a scan depends on (source)

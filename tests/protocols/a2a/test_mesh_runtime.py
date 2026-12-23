@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """End-to-end tests for the A2A mesh scan orchestrator (offline via MockTransport)."""
 
 from __future__ import annotations

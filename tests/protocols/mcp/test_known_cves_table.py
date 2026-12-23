@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The shipped CVE table, and the validation that keeps a broken one from scanning.
 
 Two things are checked here. The first is that every entry in the table as

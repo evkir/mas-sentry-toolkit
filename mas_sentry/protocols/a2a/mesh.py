@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A2A delegation-mesh analysis: cross-agent privilege escalation.
 
 The single-target A2A card audit reasons over one agent in isolation; the

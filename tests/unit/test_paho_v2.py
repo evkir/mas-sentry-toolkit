@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Regression guard for the paho-mqtt v2 callback API migration."""
 
 import warnings

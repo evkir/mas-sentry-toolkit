@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Judging whether a launch spec pins the release it will run.
 
 The two resolvers disagree about syntax, so both are exercised in the forms

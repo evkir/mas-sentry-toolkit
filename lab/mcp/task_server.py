@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """An MCP server that defers tool calls to tasks, on the reference SDK's own extension API.
 
 The Tasks extension (SEP-2663) is not shipped by the SDK, so the deferral

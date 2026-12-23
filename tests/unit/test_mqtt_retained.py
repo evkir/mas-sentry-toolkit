@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Retained payload content: the durable half of the MQTT injection surface."""
 
 import pytest

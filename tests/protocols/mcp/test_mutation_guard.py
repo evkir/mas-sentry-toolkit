@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """A listing that did not come back is not an inventory that emptied."""
 
 from typing import Any

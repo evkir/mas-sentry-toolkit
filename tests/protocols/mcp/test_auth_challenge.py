@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The pointer a 401 carries is the entry to the whole authorization chain."""
 
 from typing import Any

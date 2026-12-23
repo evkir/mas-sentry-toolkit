@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """SSRF probe targeting fetch-class MCP tools (MarkItDown, Fetch, etc.)."""
 
 from __future__ import annotations

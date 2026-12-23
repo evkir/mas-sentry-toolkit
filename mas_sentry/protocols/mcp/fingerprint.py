@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """MCP server fingerprint - minimal info we need to attribute CVEs."""
 
 from __future__ import annotations

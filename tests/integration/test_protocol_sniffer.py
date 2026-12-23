@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """
 Integration tests for MQTT protocol sniffer.
 Requires running Docker lab: docker-compose up -d

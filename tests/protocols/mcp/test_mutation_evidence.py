@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """In-session descriptor swap: a row that carries both sides of it.
 
 Source: the mutation detector itself (`audit/tool_mutation.py`), measured

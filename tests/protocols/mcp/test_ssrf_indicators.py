@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """An SSRF confirmation has to come from the target, not from our own payload."""
 
 from typing import Any

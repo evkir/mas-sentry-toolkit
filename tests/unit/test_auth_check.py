@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 import pytest
 
 import mas_sentry.protocols.mqtt_auth_check as ac

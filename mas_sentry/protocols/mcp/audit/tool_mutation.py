@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Detect a tool inventory that changes while the scan is still running.
 
 The rug pull is the attack a static review cannot see: a server ships a benign

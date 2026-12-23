@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Unit tests for A2A artifact Part text extraction (v1.0 + v0.3.x shapes)."""
 
 from __future__ import annotations

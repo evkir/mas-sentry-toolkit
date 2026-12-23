@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """The shapes an advisory lookup works in, independent of where advisories come from.
 
 Modelled on the OSV schema (https://ossf.github.io/osv-schema/, read 2026-11-01)

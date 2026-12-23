@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """ABFP against a real Mosquitto broker. Auto-skips if broker is absent.
 
 Local run:

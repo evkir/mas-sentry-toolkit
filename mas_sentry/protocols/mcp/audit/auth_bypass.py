@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """An authorization boundary the target announces and does not apply.
 
 Source: CVE-2026-59822 (`litellm` < 1.84.0, CWE-287 and CWE-306, CVSS 4.0 8.8;

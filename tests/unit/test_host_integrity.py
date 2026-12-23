@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Judging the config file itself: who can change it, and whether it is where it looks.
 
 The exposure is built directly here rather than through a real tree. The cases

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-License-Identifier: Apache-2.0
 """Routing and server-approval keys in a repository settings file.
 
 A `*_BASE_URL` in an `env` block decides where the operator's credential is
